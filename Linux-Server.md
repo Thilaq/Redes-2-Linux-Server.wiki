@@ -18,9 +18,16 @@
 - Insira o seguinte comando `sudo apt-get upgrade` e em seguida este `apt install inetutils-ping net-tools iptables iptraf-ng man-db zip`
 ![image](https://github.com/Thilaq/Redes-2-Linux-Server/assets/84451644/29d58936-f62f-481c-8a33-e7933d90e89a)
 
+
 -  Use este comando `sudo nano /etc/ssh/sshd_config` para entra na pasta SSH
 ![image](https://github.com/Thilaq/Redes-2-Linux-Server/assets/84451644/1a45ede7-27d2-4742-8f53-548a3f06f374)
 
 - Mude o número da Porta para 222, pressione CTRL + O - Enter - CTRL + X e reinicie com este comando `/etc/init.d/ssh restart` 
 ![image](https://github.com/Thilaq/Redes-2-Linux-Server/assets/84451644/2a908d79-ad06-48b5-943f-22a5a6d23612)
+
+
+- Instale PHP e MariaDB com este comando `sudo apt install php mariadb-server`
+![image](https://github.com/Thilaq/Redes-2-Linux-Server/assets/84451644/31f0eb68-132a-40ea-aba6-7f096e24d0e4)
+
+
 
