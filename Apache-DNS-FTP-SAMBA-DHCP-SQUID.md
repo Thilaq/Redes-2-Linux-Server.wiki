@@ -18,3 +18,11 @@ SAMBA
 DHCP
 - use este comando para instalar `sudo apt-get install isc-dhcp-server`
 ![image](https://github.com/Thilaq/Redes-2-Linux-Server/assets/84451644/d89513f0-fda1-4116-bbf7-d187fa21800f)
+
+SQUID
+- use este comando para instalar `sudo apt install squid`
+![image](https://github.com/Thilaq/Redes-2-Linux-Server/assets/84451644/0d4360e5-ad44-4e07-875d-6196ec1f49b2)
+
+IPSec
+- use este comando para instalar `sudo apt-get install strongswan`
+![image](https://github.com/Thilaq/Redes-2-Linux-Server/assets/84451644/f2760ba5-dd8e-42c0-8c09-863a63b89129)
