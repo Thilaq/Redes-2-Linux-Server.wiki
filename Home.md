@@ -1,3 +1,5 @@
+Não consegui realizar a instalação e configurar nenhum dos programas ou serviços no Linux Server, procurei em todo site e pedi ajuda aos meus colegas mas não me permitia instalar, não sei como consertar isso então o trabalho se encontra incompleto. Espero que entenda.
+
 - Baixe a ISO[aqui](https://ubuntu.com/download/server)
 - Baixe a Máquina Virtual [aqui](https://www.virtualbox.org/)
 - Siga este tutorial para configurar a máquina virtual [aqui](https://tecnoblog.net/responde/como-criar-uma-maquina-virtual-virtualbox/)
