@@ -35,3 +35,6 @@ Consegui descobrir a razão do problema caso esteja lendo isso professor é pq a
 - Mude o número da Porta para 222, pressione CTRL + O - Enter - CTRL + X e reinicie com este comando `/etc/init.d/ssh restart` 
 ![image](https://github.com/Thilaq/Redes-2-Linux-Server/assets/84451644/2a908d79-ad06-48b5-943f-22a5a6d23612)
 
+No terminal do Windows
+`ssh usuario@ip_maquina_virtual -p numero_porta`
+![image](https://github.com/Thilaq/Redes-2-Linux-Server/assets/84451644/8c73c280-bf71-498d-92b1-bda0af33c4f2)
