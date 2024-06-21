@@ -1,59 +1,81 @@
 ### Instalação
-Instale com este comando `apt install proftpd proftpd-doc`
+Instale o ProFTPD e a documentação utilizando o comando `apt install proftpd proftpd-doc`.
 
 ### Configuração
-Backup `cp  /etc/proftpd/proftpd.conf /etc/proftpd/proftpd.conf.backup`
-arquivo de configuração `nano /etc/proftpd/proftpd.conf` 
-
-Aqui está uma versão reformulada para parecer que outra pessoa escreveu:
-
----
 
 Aqui estão algumas configurações importantes para ajustar no servidor:
 
 1. **Nome do servidor:**
-   - Informe o nome do servidor em `ServerName`.
+   - Configure o nome do servidor em `ServerName`.
 
 2. **"Descomentar" a linha que contém `Default Root ~`:**
-
+   - Certifique-se de remover o comentário (`#`) na linha que contém `Default Root ~` para definir o diretório raiz padrão.
 
 3. **Limitar números de usuários simultâneos:**
-   - O número padrão é definido para 30 em `MaxInstances`. Recomenda-se alterar para 5 para otimizar o desempenho.
+   - Em `MaxInstances`, o número padrão é definido como 30. Recomenda-se alterar para 5 para melhorar o desempenho.
 
 4. **Limitar taxa de download:**
-   - Adicione a seguinte linha `TransferRate RETR 8:10` final do arquivo para configurar a limitação de download.
+   - Adicione a linha `TransferRate RETR 8:10` ao final do arquivo para configurar a limitação de download.
 
 5. **Ocultar links do sistema:**
    - Altere a configuração de "on" para "off" em `ShowSymLinks` para ocultar os links do sistema.
 
 6. **Bloquear acesso via terminal:**
-   - Descomente a linha `RequireValidShell` off para impedir o acesso via terminal.
+   - Descomente a linha `RequireValidShell off` para impedir o acesso via terminal.
 
 7. **Bloquear acesso via root:**
-   - Inclua a linha `RootLogin` off logo abaixo do passo anterior para restringir o acesso ao root.
+   - Inclua a linha `RootLogin off` abaixo da configuração anterior para restringir o acesso ao root.
 
 8. **"Descomentar" tag que permite o acesso anônimo:**
-   - procure pela tag `</Anonymous>` que deve ser descomentada para permitir o acesso anônimo.
+   - Procure pela tag `</Anonymous>` no arquivo de configuração e remova o comentário para permitir o acesso anônimo.
 
 9. **Restringir para 2 a quantidade de acessos anônimos simultâneos:**
    - Ajuste a configuração `MaxClients` para limitar o número máximo de acessos anônimos simultâneos para dois.
 
-Criação do Usuário `adduser thiagoff`
-![image](https://github.com/Thilaq/Redes-2-Linux-Server/assets/84451644/5671a1e9-0d73-4e4c-918e-d67feeaccb89)
-Criar pasta ftp `mkdir /home/thiagoff/ftp`
-Configurando acesso
-`thiagoff:thiagoff /home/thiagoff/ftp`
-`chmod 770 /home/thiagoff/ftp`
+### Criação do Usuário
+Para criar o usuário:
 
-coloque o comando `nano /etc/passwd` e encontre a linha com o usuário criado e ajuste de acordo com a imagem e salve.
+```bash
+adduser thiagoff
+```
+
+![image](https://github.com/Thilaq/Redes-2-Linux-Server/assets/84451644/5671a1e9-0d73-4e4c-918e-d67feeaccb89)
+
+### Criar Pasta FTP
+Crie uma pasta FTP para o usuário:
+
+```bash
+mkdir /home/thiagoff/ftp
+chmod 770 /home/thiagoff/ftp
+```
+
+Configure o acesso do usuário `thiagoff` à pasta FTP.
+
+Edite o arquivo `/etc/passwd` conforme mostrado na imagem:
+
 ![image](https://github.com/Thilaq/Redes-2-Linux-Server/assets/84451644/1a7edbfc-713a-41f9-a018-d52195cab6b2)
 
 ### Teste
-Adicionar arquivos na pasta `touch /home/albertoff/ftp/teste.txt`
-reiniciar `/etc/init.d/proftpd restart`
-verificar `/etc/init.d/proftpd status`
+Adicione um arquivo de teste na pasta FTP:
 
-E procurar no seu explorador de arquivos com o IP
+```bash
+touch /home/albertoff/ftp/teste.txt
+```
+
+Reinicie o serviço do ProFTPD:
+
+```bash
+/etc/init.d/proftpd restart
+```
+
+Verifique o status do serviço do ProFTPD:
+
+```bash
+/etc/init.d/proftpd status
+```
+
+Acesse a partir do seu explorador de arquivos utilizando o IP do servidor:
+
 ![image](https://github.com/Thilaq/Redes-2-Linux-Server/assets/84451644/ae318a78-1a2e-4e66-815a-52002f451c43)
 
-
+Estas etapas devem ajudar a configurar e testar o servidor FTP utilizando ProFTPD de acordo com suas necessidades. Certifique-se de ajustar as configurações conforme a sua infraestrutura e requisitos específicos.
