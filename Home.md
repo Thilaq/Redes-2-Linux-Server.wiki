@@ -5,7 +5,9 @@
 **Professor:** Paulo Henrique S. Barbosa
 
 
-Não consegui realizar a instalação e configurar nenhum dos programas ou serviços no Linux Server, procurei em todo site e pedi ajuda aos meus colegas mas não me permitia instalar, não sei como consertar isso então o trabalho se encontra incompleto, tentei o que pude pra consertar isso até o dia de entrega, mas o touchpad do meu notebook parou de funcionar hoje e eu não consegui continuar tentando consertar esse problema, Espero que entenda.
+-Não consegui realizar a instalação e configurar nenhum dos programas ou serviços no Linux Server, procurei em todo site e pedi ajuda aos meus colegas mas não me permitia instalar, não sei como consertar isso então o trabalho se encontra incompleto, tentei o que pude pra consertar isso até o dia de entrega, mas o touchpad do meu notebook parou de funcionar hoje e eu não consegui continuar tentando consertar esse problema, Espero que entenda.-
+
+Consegui descobrir a razão do problema caso esteja lendo isso professor é pq ainda estou editando a wiki
 
 - Baixe a ISO[aqui](https://ubuntu.com/download/server)
 - Baixe a Máquina Virtual [aqui](https://www.virtualbox.org/)
