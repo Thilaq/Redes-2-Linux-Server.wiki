@@ -6,11 +6,6 @@
 
 ---
 
-**Relatório de Atividades:**
-
-Não consegui realizar a instalação e configurar nenhum dos programas ou serviços no Linux Server. Procurei em todo site e pedi ajuda aos meus colegas, mas não consegui instalar. Não sei como consertar isso, então o trabalho se encontra incompleto. Tentei o que pude até o dia de entrega, mas o touchpad do meu notebook parou de funcionar hoje e eu não consegui continuar tentando consertar esse problema. Espero que entenda.
-
-Consegui descobrir a razão do problema. Caso esteja lendo isso, professor, é porque ainda estou editando a wiki.
 
 ---
 
