@@ -22,30 +22,19 @@ Deixe como na imagem e pressione `Ctrl+x > y > Enter` para salvar
 ### Criação de Virtual Host
 vá para o diretório /etc/apache2/, use o comando ```cd sites-available/000-default.conf sites-available/thiago.conf``` para criar um novo comando
 
+Preencha com ServerName, ServerAdmin e DocumentRoot, e salve da mesma forma que já fizemos anteriormente:
 ![image](https://github.com/Thilaq/Redes-2-Linux-Server/assets/84451644/f905134c-4e9c-4769-9a22-1af4ce46b8a5)
+vamos criar a pasta `cd /var/www/mkdir thilaq`
 
+vamos habilitar nosso virtual host `a2ensite thilaq.conf`, `a2dissite 000-default.conf`
+![image](https://github.com/Thilaq/Redes-2-Linux-Server/assets/84451644/f54ccd0c-7779-4f71-9b2a-f474c2c8049e)
 
-DNS
+dentro da nossa pasta iremos criar nosso site
+`touch index.html
+nano index.html`
+![image](https://github.com/Thilaq/Redes-2-Linux-Server/assets/84451644/35a0ecd4-bae0-4730-980e-3320f8a888a9)
 
-- Use o comando `sudo apt-get install bind9 bind9utils bind9utils` para instalar o protocolo bind9
+dê reload ` systemctl restart apache2`
+insira o IP no seu navegador
+![image](https://github.com/Thilaq/Redes-2-Linux-Server/assets/84451644/e089aa4e-1a3e-433b-855b-fb8a9aad5d46)
 
-FTP
-
-- Use o comando `sudo apt-get install proftpd` para instalar
-    
-![image](https://github.com/Thilaq/Redes-2-Linux-Server/assets/84451644/009ed3e2-d06d-4f3a-bf5d-7699ad3d9536)
-
-SAMBA
-![image](https://github.com/Thilaq/Redes-2-Linux-Server/assets/84451644/d9628e15-f43b-47d9-af3e-a4faa5f7480e)
-
-DHCP
-- use este comando para instalar `sudo apt-get install isc-dhcp-server`
-![image](https://github.com/Thilaq/Redes-2-Linux-Server/assets/84451644/d89513f0-fda1-4116-bbf7-d187fa21800f)
-
-SQUID
-- use este comando para instalar `sudo apt install squid`
-![image](https://github.com/Thilaq/Redes-2-Linux-Server/assets/84451644/0d4360e5-ad44-4e07-875d-6196ec1f49b2)
-
-IPSec
-- use este comando para instalar `sudo apt-get install strongswan`
-![image](https://github.com/Thilaq/Redes-2-Linux-Server/assets/84451644/f2760ba5-dd8e-42c0-8c09-863a63b89129)
